@@ -1,6 +1,5 @@
-require("dotenv").config();
-
-const { chromium } = require("playwright");
+import "dotenv/config";
+import { chromium } from "playwright";
 
 async function main() {
   const browser = await chromium.launch({
@@ -31,7 +30,7 @@ async function main() {
 
   await page.waitForTimeout(5000);
 
-  //await browser.close();
+  // await browser.close();
 }
 
 main().catch(console.error);
